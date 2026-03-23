@@ -1,5 +1,6 @@
 Algoritmo Primero
-	Definir Alumnos Como Entero
-	Escribir "Ingrese cantidad de alumnos" ; Leer Alumnos
+	Definir AlumnosM , AlumnosF Como Entero
+	Escribir "Ingrese cantidad de alumnos" ; Leer AlumnosM
+        Escribir "Ingrese cantidad de alumnas" ; Leer AlumnosF
 FinAlgoritmo
 	
