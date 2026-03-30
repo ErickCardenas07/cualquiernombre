@@ -1,5 +1,7 @@
  Algoritmo Primero
 	Definir Alumno Como Entero
-	Escribir "Numero de alumnos" ; Leer Alumnos
+	Escribir "Ingrese total de alumnos registrados"
+	Leer Alumnos 
+	Escribir "Los alumnos ingresados son " , Alumnos 
 FinAlgoritmo
 	
